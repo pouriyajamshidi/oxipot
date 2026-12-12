@@ -14,7 +14,7 @@ RUN rm -rf src
 COPY ./src ./src
 RUN touch src/main.rs && cargo build --release
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates
 
